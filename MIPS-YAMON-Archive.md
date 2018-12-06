@@ -6,7 +6,7 @@ The latest version is 02.22
 
 But the download links on mips site is dead. https://www.linux-mips.org/wiki/YAMON did not supply a download link either.
 
-I searched and found some of the old versions to save here. It will be much better if anyone can supply some other old versions.
+I searched and found some of the old versions. It will be much better if anyone can supply some other old versions.
 
 Wish it helpful!
 
